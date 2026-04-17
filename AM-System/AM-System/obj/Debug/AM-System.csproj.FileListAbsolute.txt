@@ -1,0 +1,71 @@
+C:\Users\pasin\OneDrive\Desktop\thauu\AM-System\AM-System\bin\Debug\AM-System.exe.config
+C:\Users\pasin\OneDrive\Desktop\thauu\AM-System\AM-System\bin\Debug\AM-System.exe
+C:\Users\pasin\OneDrive\Desktop\thauu\AM-System\AM-System\bin\Debug\AM-System.pdb
+C:\Users\pasin\OneDrive\Desktop\thauu\AM-System\AM-System\obj\Debug\AM-System.csproj.AssemblyReference.cache
+C:\Users\pasin\OneDrive\Desktop\thauu\AM-System\AM-System\obj\Debug\AM_System.Form1.resources
+C:\Users\pasin\OneDrive\Desktop\thauu\AM-System\AM-System\obj\Debug\AM_System.Properties.Resources.resources
+C:\Users\pasin\OneDrive\Desktop\thauu\AM-System\AM-System\obj\Debug\AM-System.csproj.GenerateResource.cache
+C:\Users\pasin\OneDrive\Desktop\thauu\AM-System\AM-System\obj\Debug\AM-System.csproj.CoreCompileInputs.cache
+C:\Users\pasin\OneDrive\Desktop\thauu\AM-System\AM-System\obj\Debug\AM-System.exe
+C:\Users\pasin\OneDrive\Desktop\thauu\AM-System\AM-System\obj\Debug\AM-System.pdb
+C:\Users\pasin\OneDrive\Desktop\thauu\AM-System\AM-System\obj\Debug\AM_System.Login.resources
+C:\Users\pasin\OneDrive\Desktop\thauu\AM-System\AM-System\obj\Debug\AM_System.Admin_Sign.resources
+C:\Users\pasin\OneDrive\Desktop\thauu\AM-System\AM-System\obj\Debug\AM_System.UserSignup.resources
+C:\Users\pasin\OneDrive\Desktop\thauu\AM-System\AM-System\obj\Debug\AM_System.LogAdmin.resources
+C:\Users\pasin\OneDrive\Desktop\thauu\AM-System\AM-System\obj\Debug\AM_System.LogUser.resources
+C:\Users\pasin\OneDrive\Desktop\thauu\AM-System\AM-System\obj\Debug\AM_System.AdminHome.resources
+C:\Users\pasin\OneDrive\Desktop\thauu\AM-System\AM-System\obj\Debug\AM_System.AddDetails.resources
+C:\Users\pasin\OneDrive\Desktop\thauu\AM-System\AM-System\obj\Debug\AM_System.SearchForm.resources
+C:\Users\pasin\OneDrive\Desktop\thauu\AM-System\AM-System\bin\Debug\Agry.mdf
+C:\Users\pasin\OneDrive\Desktop\thauu\AM-System\AM-System\bin\Debug\Agry_log.ldf
+C:\Users\pasin\OneDrive\Desktop\thauu\AM-System\AM-System\obj\Debug\AM_System.AboutUs.resources
+C:\Users\pasin\OneDrive\Desktop\thauu\AM-System\AM-System\obj\Debug\AM_System.MapForm.resources
+C:\Users\pasin\OneDrive\Desktop\thauu\AM-System\AM-System\obj\Debug\AM_System.HelpCenter.resources
+D:\Projects\Group Project ACP (Goup No 21)\AM-System\AM-System\bin\Debug\Agry.mdf
+D:\Projects\Group Project ACP (Goup No 21)\AM-System\AM-System\bin\Debug\Agry_log.ldf
+D:\Projects\Group Project ACP (Goup No 21)\AM-System\AM-System\bin\Debug\AM-System.exe.config
+D:\Projects\Group Project ACP (Goup No 21)\AM-System\AM-System\bin\Debug\AM-System.exe
+D:\Projects\Group Project ACP (Goup No 21)\AM-System\AM-System\bin\Debug\AM-System.pdb
+D:\Projects\Group Project ACP (Goup No 21)\AM-System\AM-System\obj\Debug\AM-System.csproj.AssemblyReference.cache
+D:\Projects\Group Project ACP (Goup No 21)\AM-System\AM-System\obj\Debug\AM_System.AboutUs.resources
+D:\Projects\Group Project ACP (Goup No 21)\AM-System\AM-System\obj\Debug\AM_System.AddDetails.resources
+D:\Projects\Group Project ACP (Goup No 21)\AM-System\AM-System\obj\Debug\AM_System.AdminHome.resources
+D:\Projects\Group Project ACP (Goup No 21)\AM-System\AM-System\obj\Debug\AM_System.Admin_Sign.resources
+D:\Projects\Group Project ACP (Goup No 21)\AM-System\AM-System\obj\Debug\AM_System.Form1.resources
+D:\Projects\Group Project ACP (Goup No 21)\AM-System\AM-System\obj\Debug\AM_System.HelpCenter.resources
+D:\Projects\Group Project ACP (Goup No 21)\AM-System\AM-System\obj\Debug\AM_System.LogAdmin.resources
+D:\Projects\Group Project ACP (Goup No 21)\AM-System\AM-System\obj\Debug\AM_System.Login.resources
+D:\Projects\Group Project ACP (Goup No 21)\AM-System\AM-System\obj\Debug\AM_System.LogUser.resources
+D:\Projects\Group Project ACP (Goup No 21)\AM-System\AM-System\obj\Debug\AM_System.MapForm.resources
+D:\Projects\Group Project ACP (Goup No 21)\AM-System\AM-System\obj\Debug\AM_System.Properties.Resources.resources
+D:\Projects\Group Project ACP (Goup No 21)\AM-System\AM-System\obj\Debug\AM_System.SearchForm.resources
+D:\Projects\Group Project ACP (Goup No 21)\AM-System\AM-System\obj\Debug\AM_System.UserSignup.resources
+D:\Projects\Group Project ACP (Goup No 21)\AM-System\AM-System\obj\Debug\AM-System.csproj.GenerateResource.cache
+D:\Projects\Group Project ACP (Goup No 21)\AM-System\AM-System\obj\Debug\AM-System.csproj.CoreCompileInputs.cache
+D:\Projects\Group Project ACP (Goup No 21)\AM-System\AM-System\obj\Debug\AM-System.exe
+D:\Projects\Group Project ACP (Goup No 21)\AM-System\AM-System\obj\Debug\AM-System.pdb
+D:\Projects\Group Project ACP (Goup No 21)\AM-System\AM-System\obj\Debug\AM-System.exe.config
+D:\Projects\acpProject\AM-System\AM-System\bin\Debug\Agry.mdf
+D:\Projects\acpProject\AM-System\AM-System\bin\Debug\Agry_log.ldf
+D:\Projects\acpProject\AM-System\AM-System\bin\Debug\AM-System.exe.config
+D:\Projects\acpProject\AM-System\AM-System\bin\Debug\AM-System.exe
+D:\Projects\acpProject\AM-System\AM-System\bin\Debug\AM-System.pdb
+D:\Projects\acpProject\AM-System\AM-System\obj\Debug\AM-System.csproj.AssemblyReference.cache
+D:\Projects\acpProject\AM-System\AM-System\obj\Debug\AM-System.exe.config
+D:\Projects\acpProject\AM-System\AM-System\obj\Debug\AM_System.AboutUs.resources
+D:\Projects\acpProject\AM-System\AM-System\obj\Debug\AM_System.AddDetails.resources
+D:\Projects\acpProject\AM-System\AM-System\obj\Debug\AM_System.AdminHome.resources
+D:\Projects\acpProject\AM-System\AM-System\obj\Debug\AM_System.Admin_Sign.resources
+D:\Projects\acpProject\AM-System\AM-System\obj\Debug\AM_System.Form1.resources
+D:\Projects\acpProject\AM-System\AM-System\obj\Debug\AM_System.HelpCenter.resources
+D:\Projects\acpProject\AM-System\AM-System\obj\Debug\AM_System.LogAdmin.resources
+D:\Projects\acpProject\AM-System\AM-System\obj\Debug\AM_System.Login.resources
+D:\Projects\acpProject\AM-System\AM-System\obj\Debug\AM_System.LogUser.resources
+D:\Projects\acpProject\AM-System\AM-System\obj\Debug\AM_System.MapForm.resources
+D:\Projects\acpProject\AM-System\AM-System\obj\Debug\AM_System.Properties.Resources.resources
+D:\Projects\acpProject\AM-System\AM-System\obj\Debug\AM_System.SearchForm.resources
+D:\Projects\acpProject\AM-System\AM-System\obj\Debug\AM_System.UserSignup.resources
+D:\Projects\acpProject\AM-System\AM-System\obj\Debug\AM-System.csproj.GenerateResource.cache
+D:\Projects\acpProject\AM-System\AM-System\obj\Debug\AM-System.csproj.CoreCompileInputs.cache
+D:\Projects\acpProject\AM-System\AM-System\obj\Debug\AM-System.exe
+D:\Projects\acpProject\AM-System\AM-System\obj\Debug\AM-System.pdb
